@@ -1,11 +1,11 @@
 ---
-name: bolo-de-camadas
+name: edicao-em-camadas
 description: Edita um vídeo falado (você falando para a câmera) num reel vertical 1080×1920 com motion graphics em 5 camadas — o take, a legenda palavra por palavra, o rosto num card, gráficos que desenham o que você fala, zoom e som em cada movimento — com o Claude Code e o Remotion (ou HyperFrames). Tem estilos prontos por nicho (corretor de imóveis, personal trainer, professor de inglês, chef, finanças) e um modelo para criar o estilo de qualquer outra profissão. Use quando a pessoa quiser editar um reel/vídeo falado, fazer motion graphics, legendas animadas, ou mencionar um desses nichos.
 ---
 
-# Bolo de camadas
+# Edição em camadas
 
-Um reel falado bem editado é um bolo de **5 camadas**, uma em cima da outra. A pessoa só grava a fala; o resto é código.
+Um reel falado bem editado é feito em **5 camadas**, uma em cima da outra. A pessoa só grava a fala; o resto é código.
 
 1. **O take** — a fala gravada (já cortada pela pessoa). É a base: não recorte nem mude a cor sem pedirem.
 2. **A legenda** — palavra por palavra, cada uma no seu tempo (transcrição com tempos), 1 a 3 palavras por vez, a palavra de ênfase destacada.

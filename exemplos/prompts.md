@@ -3,7 +3,7 @@
 Copie, troque o que está entre colchetes e cole no Claude Code, dentro da pasta do projeto.
 
 ## 1. Começar
-> Usa a skill bolo-de-camadas no estilo [corretor / personal / inglês / chef / finanças]. O meu take está em public/take.mp4. Transcreve com tempos, me mostra a tabela de cenas e só escreve o código depois que eu aprovar.
+> Usa a skill edicao-em-camadas no estilo [corretor / personal / inglês / chef / finanças]. O meu take está em public/take.mp4. Transcreve com tempos, me mostra a tabela de cenas e só escreve o código depois que eu aprovar.
 
 ## 2. Mandar as referências
 > Coloquei 3 vídeos de referência em refs/. Extrai alguns quadros de cada um, me diz o que dá pra aproveitar (ritmo, transição, como o texto entra) e aplica isso no estilo, sem copiar marcas nem conteúdo deles.
@@ -26,4 +26,4 @@ Copie, troque o que está entre colchetes e cole no Claude Code, dentro da pasta
 > Coloca um som em cada coisa que aparece, e som de teclado quando o texto se digita.
 
 ## Nicho novo
-> A minha profissão é [profissão]. Usa a skill bolo-de-camadas e cria o estilo com o modelo nichos/novo-nicho.md: me faz as perguntas, monta o estilo e salva como nichos/[profissao].md antes de editar.
+> A minha profissão é [profissão]. Usa a skill edicao-em-camadas e cria o estilo com o modelo nichos/novo-nicho.md: me faz as perguntas, monta o estilo e salva como nichos/[profissao].md antes de editar.

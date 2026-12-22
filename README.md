@@ -1,4 +1,4 @@
-# 🎂 Bolo de camadas
+# 🎬 Edição em camadas
 
 **Você só grava a fala. O Claude Code monta o resto: legenda, rosto, gráficos, zoom e som.**
 
@@ -14,7 +14,8 @@ graphics, em 5 camadas:
 Os vídeos são feitos com o [Remotion](https://www.remotion.dev) (vídeo em código React, desenhado quadro a quadro) ou com o
 [HyperFrames](https://hyperframes.dev).
 
-Criado por [@cauhi](https://www.instagram.com/cauhi) · [cauhi.com](https://cauhi.com)
+Mantido por [Marcos Novell](https://github.com/eumarcosnovell). Baseado no [Bolo de camadas](https://github.com/pcauhi/bolo-de-camadas),
+criado por [@cauhi](https://www.instagram.com/cauhi) · [cauhi.com](https://cauhi.com), sob licença MIT.
 
 ---
 
@@ -33,24 +34,24 @@ Quando você usa a skill, o Claude pergunta qual estilo você quer:
 
 Todos com os efeitos novos: texto que se mexe, uma forma virando outra, câmera em movimento, 3D e rastro.
 
-Não tem a sua profissão? Comenta **NICHO** e a sua profissão no meu reel que eu crio o estilo. Ou peça para o Claude criar
-com o modelo `nichos/novo-nicho.md`.
+Não tem a sua profissão? Peça para o Claude criar o estilo com o modelo `nichos/novo-nicho.md`.
 
 ## O que você precisa
 
 - O **Claude Code** (precisa de um plano pago do Claude ou de uso da API)
-- **Node.js** e **ffmpeg** instalados
+- **Node.js** e **ffmpeg** instalados. No Windows: `winget install OpenJS.NodeJS.LTS` e `winget install Gyan.FFmpeg`
+  (depois feche e abra o terminal). No Mac: `brew install node ffmpeg`. O Remotion vem junto com cada projeto.
 - Um **vídeo seu falando** (gravado no celular serve), já cortado do jeito que você gosta
 
 ## Como instalar
 
 **No Claude Code**
 ```bash
-git clone https://github.com/pcauhi/bolo-de-camadas ~/.claude/skills/bolo-de-camadas
+git clone https://github.com/eumarcosnovell/edicao-em-camadas ~/.claude/skills/edicao-em-camadas
 ```
 
 **No claude.ai**
-1. Baixe o [`bolo-de-camadas.zip`](https://github.com/pcauhi/bolo-de-camadas/releases/latest/download/bolo-de-camadas.zip).
+1. Baixe o [`edicao-em-camadas.zip`](https://github.com/eumarcosnovell/edicao-em-camadas/releases/latest/download/edicao-em-camadas.zip).
 2. No Claude, vá em **Configurações → Capacidades → Skills** e envie o `.zip`.
 
 (Para renderizar o vídeo você precisa do Claude Code no seu computador; no claude.ai dá para planejar o estilo e as cenas.)
@@ -64,7 +65,7 @@ git clone https://github.com/pcauhi/bolo-de-camadas ~/.claude/skills/bolo-de-cam
    claude
    ```
    Coloque o seu vídeo na pasta `public/` do projeto e diga:
-   > Usa a skill bolo-de-camadas no estilo corretor. O meu take está em public/take.mp4.
+   > Usa a skill edicao-em-camadas no estilo corretor. O meu take está em public/take.mp4.
 2. **Referências** — mande 2 ou 3 vídeos de referência (Pinterest, Google) na pasta `refs/`.
 3. **Descreva como um diretor, passo a passo** — texto que se mexe, uma forma virando outra, câmera em movimento,
    imagens 3D. O Claude mostra a tabela de cenas para você aprovar antes de escrever o código.
@@ -81,4 +82,5 @@ físicas e empresas de até 3 pessoas; acima disso precisa da licença de empres
 
 ## Licença
 
-[MIT](LICENSE): use, modifique e compartilhe à vontade, mantendo o crédito.
+[MIT](LICENSE): use, modifique e compartilhe à vontade, mantendo o crédito. O aviso de copyright original (Cauhi) fica no
+`LICENSE`.
