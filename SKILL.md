@@ -1,6 +1,6 @@
 ---
 name: edicao-em-camadas
-description: Edita um vídeo falado (você falando para a câmera) num reel vertical 1080×1920 com motion graphics em 5 camadas — o take, a legenda palavra por palavra, o rosto num card, gráficos que desenham o que você fala, zoom e som em cada movimento — com o Claude Code e o Remotion (ou HyperFrames). Tem estilos prontos por nicho (corretor de imóveis, personal trainer, professor de inglês, chef, finanças) e um modelo para criar o estilo de qualquer outra profissão. Use quando a pessoa quiser editar um reel/vídeo falado, fazer motion graphics, legendas animadas, ou mencionar um desses nichos.
+description: Edita um vídeo falado (você falando para a câmera) num reel vertical 1080×1920 com motion graphics em 5 camadas — o take, a legenda palavra por palavra, o rosto num card, gráficos que desenham o que você fala, zoom e som em cada movimento — com o Claude Code e o Remotion (ou HyperFrames). Tem estilos prontos por nicho (corretor de imóveis, personal trainer, professor de inglês, chef, finanças, dentista, médico, advogado, contador, automotivo, moda e beleza, pet, indústria, restaurante e delivery, farmácia) e um modelo para criar o estilo de qualquer outra profissão. Use quando a pessoa quiser editar um reel/vídeo falado, fazer motion graphics, legendas animadas, ou mencionar um desses nichos.
 ---
 
 # Edição em camadas
@@ -24,9 +24,19 @@ Se a pessoa ainda não disse, pergunte qual estilo ela quer e mostre as opções
 | Professor de inglês | `nichos/ingles.md` | lousa de giz, correção em vermelho, marca-texto |
 | Chef | `nichos/chef.md` | cozinha alegre, cartão de receita, checklist de ingredientes |
 | Finanças | `nichos/financas.md` | painel de dados escuro, barras, curva de crescimento |
+| Dentista | `nichos/dentista.md` | consultório claro, azul-petróleo e menta, dente em camadas (regras do CFO) |
+| Médico | `nichos/medico.md` | material de saúde, azul e coral, silhueta e calendário de exames (regras do CFM) |
+| Advogado | `nichos/advogado.md` | parecer sóbrio, marinho e vinho, artigo de lei sublinhado (regras da OAB) |
+| Contador | `nichos/contador.md` | planilha clara, verde, calendário fiscal e números que rolam |
+| Automotivo | `nichos/automotivo.md` | grafite metálico com vermelho, painel, peça explodida, órbita no carro |
+| Moda e beleza | `nichos/moda.md` | editorial de loja, nude e rosé, provador e etiqueta |
+| Pet | `nichos/pet.md` | clínica alegre, laranja e turquesa, carteira de vacina e bolhas |
+| Indústria e distribuidora | `nichos/industria.md` | desenho técnico, azul-aço e amarelo, cotas e corte do material |
+| Restaurante e delivery | `nichos/restaurante.md` | cardápio quente, kraft e tomate, comanda e moto no mapa |
+| Farmácia | `nichos/farmacia.md` | balcão limpo, verde, relógio de dose (regras da Anvisa) |
 | Outra profissão | `nichos/novo-nicho.md` | crie o estilo com a pessoa a partir do modelo |
 
-Leia **só** o arquivo do nicho escolhido. Para outra profissão, siga `nichos/novo-nicho.md`, monte o estilo junto com a pessoa e salve como `nichos/<profissao>.md` antes de editar.
+Se a empresa tem marca (logo, cor, fonte), as cores do nicho são só a base: troque pela cor da marca, tirada do arquivo original do logo ou do site, não de print. Leia **só** o arquivo do nicho escolhido. Para outra profissão, siga `nichos/novo-nicho.md`, monte o estilo junto com a pessoa e salve como `nichos/<profissao>.md` antes de editar.
 
 ## O passo a passo (5 passos)
 

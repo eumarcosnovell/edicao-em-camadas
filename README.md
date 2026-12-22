@@ -30,6 +30,16 @@ Quando você usa a skill, o Claude pergunta qual estilo você quer:
 | 🇺🇸 Professor de inglês | lousa de giz, correção em vermelho, marca-texto |
 | 🧁 Chef | cozinha alegre, cartão de receita, checklist de ingredientes |
 | 📈 Finanças | painel de dados escuro, barras e curva de crescimento |
+| 🦷 Dentista | consultório claro, dente em camadas, dentro das regras do CFO |
+| 🩺 Médico | material de saúde, silhueta e calendário de exames, dentro das regras do CFM |
+| ⚖️ Advogado | parecer sóbrio, artigo de lei sublinhado, dentro das regras da OAB |
+| 🧾 Contador | planilha clara, calendário fiscal e números que rolam |
+| 🚗 Automotivo | grafite metálico, painel, peça explodida e órbita no carro |
+| 👗 Moda e beleza | editorial de loja, provador e etiqueta |
+| 🐾 Pet | clínica alegre, carteira de vacina e bolhas de sabão |
+| 🏭 Indústria e distribuidora | desenho técnico, cotas e corte do material |
+| 🍔 Restaurante e delivery | cardápio quente, comanda e moto no mapa |
+| 💊 Farmácia | balcão limpo, relógio de dose, dentro das regras da Anvisa |
 | ✨ Outra profissão | o Claude cria o estilo com você a partir de um modelo |
 
 Todos com os efeitos novos: texto que se mexe, uma forma virando outra, câmera em movimento, 3D e rastro.
